@@ -1,0 +1,17 @@
+services:
+  wc2026:
+    build: .
+    container_name: wc2026
+    restart: unless-stopped
+    ports:
+      - "8000:8000"          # accede en http://IP_DE_TU_VPS:8000
+    environment:
+      - ODDS_API_KEY=${ODDS_API_KEY}     # de The Odds API
+      - WC_USER=${WC_USER:-admin}        # usuario del login
+      - WC_PASSWORD=${WC_PASSWORD}       # contraseña del login (protege tus predicciones)
+      - WC_SECRET_KEY=${WC_SECRET_KEY}   # firma de sesiones (cualquier cadena larga)
+      - WC_REFRESH_HOURS=6               # auto-refresco (4/día; con h2h+totales+hándicap ~360 créditos/mes)
+      - WC_SIM_N=10000                   # simulaciones Monte Carlo
+      - WC_BOOKMAKERS=${WC_BOOKMAKERS:-} # casas explícitas (10 = costo de 1 región); vacío = por regiones
+    volumes:
+      - ./data:/app/data     # persiste caché, credenciales, ajustes y salidas

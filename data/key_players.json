@@ -1,0 +1,237 @@
+{
+  "_README": "Lista blanca de jugadores CLAVE (Mundial 2026). Investigada con agentes web + alineaciones REALES de ESPN + correcciones del usuario (jun 2026). Si ESPN confirma que un titular clave NO esta en el XI, se ajusta lambda del equipo. REGLA DE ORO: solo titulares fijos del plantel ACTUAL. role: attacker|creator|defender|keeper. weight: 1.0 (insustituible) o 0.6 (importante, con cobertura). El archivo lineup_adjustments.json (manual) SIEMPRE manda sobre esto. Revisar antes de cada ronda.",
+  "Argentina": [
+    {
+      "name": "Lionel Messi",
+      "role": "creator",
+      "weight": 1
+    },
+    {
+      "name": "Julián Álvarez",
+      "role": "attacker",
+      "weight": 0.6
+    }
+  ],
+  "Belgium": [
+    {
+      "name": "Kevin De Bruyne",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "Brazil": [
+    {
+      "name": "Vinícius Júnior",
+      "role": "attacker",
+      "weight": 1
+    },
+    {
+      "name": "Raphinha",
+      "role": "attacker",
+      "weight": 0.6
+    }
+  ],
+  "Canada": [
+    {
+      "name": "Jonathan David",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Colombia": [
+    {
+      "name": "Luis Díaz",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Czech Republic": [
+    {
+      "name": "Patrik Schick",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Egypt": [
+    {
+      "name": "Mohamed Salah",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "England": [
+    {
+      "name": "Harry Kane",
+      "role": "attacker",
+      "weight": 1
+    },
+    {
+      "name": "Jude Bellingham",
+      "role": "creator",
+      "weight": 0.6
+    }
+  ],
+  "France": [
+    {
+      "name": "Kylian Mbappé",
+      "role": "attacker",
+      "weight": 1
+    },
+    {
+      "name": "Michael Olise",
+      "role": "creator",
+      "weight": 1
+    },
+    {
+      "name": "Ousmane Dembélé",
+      "role": "attacker",
+      "weight": 0.6
+    }
+  ],
+  "Germany": [
+    {
+      "name": "Jamal Musiala",
+      "role": "creator",
+      "weight": 1
+    },
+    {
+      "name": "Florian Wirtz",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "Iran": [
+    {
+      "name": "Mehdi Taremi",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Japan": [
+    {
+      "name": "Takefusa Kubo",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Jordan": [
+    {
+      "name": "Mousa Al-Tamari",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Morocco": [
+    {
+      "name": "Achraf Hakimi",
+      "role": "defender",
+      "weight": 1
+    }
+  ],
+  "Netherlands": [
+    {
+      "name": "Virgil van Dijk",
+      "role": "defender",
+      "weight": 1
+    }
+  ],
+  "New Zealand": [
+    {
+      "name": "Chris Wood",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Norway": [
+    {
+      "name": "Erling Haaland",
+      "role": "attacker",
+      "weight": 1
+    },
+    {
+      "name": "Martin Ødegaard",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "Portugal": [
+    {
+      "name": "Vitinha",
+      "role": "creator",
+      "weight": 1
+    },
+    {
+      "name": "Bruno Fernandes",
+      "role": "creator",
+      "weight": 0.6
+    }
+  ],
+  "Qatar": [
+    {
+      "name": "Akram Afif",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "Scotland": [
+    {
+      "name": "Scott McTominay",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "Senegal": [
+    {
+      "name": "Sadio Mané",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "South Korea": [
+    {
+      "name": "Son Heung-Min",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Spain": [
+    {
+      "name": "Pedri",
+      "role": "creator",
+      "weight": 1
+    },
+    {
+      "name": "Lamine Yamal",
+      "role": "attacker",
+      "weight": 0.6
+    }
+  ],
+  "Switzerland": [
+    {
+      "name": "Breel Embolo",
+      "role": "attacker",
+      "weight": 0.6
+    }
+  ],
+  "Turkey": [
+    {
+      "name": "Arda Güler",
+      "role": "creator",
+      "weight": 1
+    }
+  ],
+  "United States": [
+    {
+      "name": "Christian Pulisic",
+      "role": "attacker",
+      "weight": 1
+    }
+  ],
+  "Uruguay": [
+    {
+      "name": "Federico Valverde",
+      "role": "creator",
+      "weight": 1
+    }
+  ]
+}

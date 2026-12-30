@@ -1,0 +1,5 @@
+{
+  "_comentario": "Copia este archivo a data/lineup_adjustments.json y edítalo a T-10 con las bajas confirmadas. attack<1 si falta atacante clave; concede>1 si falta defensa/portero clave. Borra equipos sin novedades.",
+  "France": { "attack": 0.90 },
+  "Brazil": { "attack": 0.93, "concede": 1.05 }
+}

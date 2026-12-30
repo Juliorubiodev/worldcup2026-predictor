@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.deploy
+# Datos regenerables, SECRETOS y salidas (predicciones) — no subir nada de data/ salvo ejemplos
+data/*
+!data/*.example.json
+# Lista curada de jugadores clave (configuracion, no secreto)
+!data/key_players.json
+*.pub
+*.pem
+ssh.txt
+*cookies*.txt
+*state*.json

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.git/
+.gitignore
+docs/
+tests/
+data/results.csv
+data/*.csv
+data/*.pkl
+*.md
